@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+*.h5
+*.keras
+.DS_Store
+.pytest_cache/
+.mypy_cache/
