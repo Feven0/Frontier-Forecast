@@ -8,6 +8,7 @@ env/
 data/raw/*.csv
 data/processed/*.csv
 data/processed/*.parquet
+data/processed/*.png
 *.h5
 *.keras
 .DS_Store
